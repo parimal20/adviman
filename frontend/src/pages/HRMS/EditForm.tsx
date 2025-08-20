@@ -1,0 +1,1 @@
+export {}; // Empty module to satisfy TypeScript

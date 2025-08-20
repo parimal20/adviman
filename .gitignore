@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.env
+*.sqlite3
+*.log
+*.db
+*.egg-info/
+
+# Alembic
+alembic/versions/*.pyc
+
+# Node
+node_modules/
+dist/
+build/
+
+# Docker
+docker/postgres/data/
+
+# React
+.env.local
+.env.development
+.env.production
+frontend/build/
+
+# IDEs
+.vscode/
+.idea/
+
+# Database volume (ignore local data, keep init scripts)
+db/**
+!db/*.sql
+ 
+# Deployment bundle (keep local only)
+deployment/
+deployment.zip
+ 
